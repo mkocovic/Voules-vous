@@ -1,0 +1,22 @@
+{
+  "HomePage": {
+    "title": "Bienvenido",
+    "description": "Comienza editando esta página."
+  },
+  "Navigation": {
+    "home": "Inicio",
+    "about": "Acerca de"
+  },
+  "Common": {
+    "loading": "Cargando...",
+    "error": "Se ha producido un error",
+    "locale": "Español"
+  },
+  "menu": {
+    "title": "Menú",
+    "selectMenu": "Selecciona un menú",
+    "price": "Precio",
+    "empty": "No hay elementos en esta categoría",
+    "viewMenu": "Ver menú"
+  }
+}

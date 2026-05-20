@@ -1,0 +1,8 @@
+node_modules
+.next
+.git
+.env.local
+out
+out.zip
+pdf_preview
+*.pdf

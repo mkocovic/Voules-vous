@@ -1,0 +1,22 @@
+{
+  "HomePage": {
+    "title": "Welcome",
+    "description": "Get started by editing this page."
+  },
+  "Navigation": {
+    "home": "Home",
+    "about": "About"
+  },
+  "Common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "locale": "English"
+  },
+  "menu": {
+    "title": "Menu",
+    "selectMenu": "Select a menu",
+    "price": "Price",
+    "empty": "No items in this category",
+    "viewMenu": "View menu"
+  }
+}
